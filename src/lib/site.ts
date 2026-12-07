@@ -17,11 +17,20 @@ export const defaultDescription =
 	'Jessica Ekpo is a software engineer in Lagos building frontend and product systems for fintech, SaaS, events, and developer tools.';
 
 export const routes = [
-	{ path: '/', title: 'Jessica Ekpo — Software Engineer', description: defaultDescription },
+	{
+		path: '/',
+		title: 'Desk — Jessica Ekpo',
+		description: 'The desk of Jessica Ekpo, a software engineer in Lagos.'
+	},
 	{
 		path: '/desk',
 		title: 'Desk — Jessica Ekpo',
 		description: 'The desk of Jessica Ekpo, a software engineer in Lagos.'
+	},
+	{
+		path: '/archive',
+		title: 'Jessica Ekpo — Software Engineer',
+		description: defaultDescription
 	},
 	{
 		path: '/work',

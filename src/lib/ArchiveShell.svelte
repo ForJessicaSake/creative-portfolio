@@ -51,7 +51,7 @@
 					{/each}
 				</nav>
 			</div>
-			<a href="/" class="mt-auto pt-10 font-mono text-[13px] hover:underline">
+			<a href="/archive" class="mt-auto pt-10 font-mono text-[13px] hover:underline">
 				Switch to Journal View →
 			</a>
 		</aside>
