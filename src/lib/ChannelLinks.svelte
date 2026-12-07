@@ -12,7 +12,7 @@
 		<a
 			href={channel.href}
 			{...linkAttrs(channel.href)}
-			class="link-move py-1 font-mono text-[11px] leading-4 tracking-[0.4px] hover:underline"
+			class="link-move py-1 font-mono text-[11px] leading-4 tracking-[0.4px] break-words hover:underline"
 		>
 			{channel.home}
 		</a>

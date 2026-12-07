@@ -189,7 +189,7 @@ export const fallback: Entry = {
 
 export const mobileDesk = [
 	{ id: 'mizan', src: '/objects/workstation.jpg', label: 'Company' },
-	{ id: 'linkedin', src: '/objects/player.jpg', label: 'LinkedIn', href: person.linkedin },
+	{ id: 'linkedin', src: '/objects/globe.jpg', label: 'LinkedIn', href: person.linkedin },
 	{ id: 'chess', src: '/objects/chess.jpg', label: 'Chess' },
 	{ id: 'oriel', src: '/objects/camera.jpg', label: 'Oriel' },
 	{ id: 'kiakia', src: '/objects/lamp.jpg', label: 'Builds' },
@@ -216,6 +216,3 @@ export const homeSkills = [
 	['Tools & Workflow', 'Git, GitHub, GitLab, Bitbucket, Figma, Jira, Notion, Trello, GoHighLevel'],
 	['AI-Assisted Development', 'Cursor, GitHub Copilot, Claude']
 ] as const;
-
-export const mobileSkills =
-	'React.js, Next.js, TypeScript, Svelte, Tailwind · Zustand, Jotai, RTK, TanStack Query · Node.js, NestJS, Fastify, Express, Python, PostgreSQL, MongoDB, Redis, RabbitMQ · Playwright, Stripe, Paystack, Fincra, Cursor, Claude';
