@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { goto } from '$app/navigation';
 	import { onMount } from 'svelte';
-	import { person, projects } from '#lib/data.ts';
+	import { person } from '#lib/data.ts';
 	import Seo from '#lib/Seo.svelte';
 	import { pageMeta } from '#lib/site.ts';
 
@@ -11,13 +11,6 @@
 
 	const beats = ['Opening the case…', 'Setting the knight…', 'Spinning the record…', 'Desk is ready.'];
 	const beat = $derived(beats[Math.min(beats.length - 1, Math.floor(progress / 28))]);
-
-	const shortcuts = [
-		{ label: 'Swapr FX', project: projects[0] },
-		{ label: 'Oriel Gallery', project: projects[1] },
-		{ label: 'Shop.co', project: projects[2] },
-		{ label: 'Goal Tracker', project: projects[3] }
-	];
 
 	const objects = [
 		['/objects/workstation.jpg', 'left-[6%] top-[18%]', '-140px', '-90px', '-28deg'],
@@ -162,18 +155,9 @@
 	</div>
 
 	<footer class="flex items-center justify-between px-5 py-4 font-mono text-[12px] text-muted sm:px-10">
-		<span>Click any object to inspect · 18 archive assets loaded</span>
+		<span>Fintech, SaaS, events, and developer tools.</span>
 		<span class="font-script text-[16px] text-ink italic">4+ years shipping production software</span>
 	</footer>
-
-	<nav class="mx-auto grid max-w-[920px] grid-cols-2 gap-3 px-5 pb-10 sm:grid-cols-4">
-		{#each shortcuts as item (item.label)}
-			<a href={item.project.href} class="card-lift rounded-2xl border border-ink bg-card p-3 text-center font-mono text-[13px]">
-				<img src={item.project.image} alt="" class="mb-2 h-20 w-full rounded-lg object-cover" />
-				{item.label}
-			</a>
-		{/each}
-	</nav>
 </section>
 
 <style>
