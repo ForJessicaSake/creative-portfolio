@@ -189,7 +189,7 @@ export const fallback: Entry = {
 
 export const mobileDesk = [
 	{ id: 'mizan', src: '/objects/workstation.jpg', label: 'Company' },
-	{ id: 'instagram', src: '/objects/player.jpg', label: 'Instagram', href: person.instagram },
+	{ id: 'linkedin', src: '/objects/player.jpg', label: 'LinkedIn', href: person.linkedin },
 	{ id: 'chess', src: '/objects/chess.jpg', label: 'Chess' },
 	{ id: 'oriel', src: '/objects/camera.jpg', label: 'Oriel' },
 	{ id: 'kiakia', src: '/objects/lamp.jpg', label: 'Builds' },

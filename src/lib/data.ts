@@ -1,7 +1,6 @@
 export const person = {
 	name: 'Jessica',
 	email: 'jessicajoseph1807@gmail.com',
-	phone: '+234 810 529 1726',
 	github: 'https://github.com/ForJessicaSake',
 	linkedin: 'https://www.linkedin.com/in/jessica-ekpo/',
 	x: 'https://x.com/forjessicasake',

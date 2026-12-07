@@ -173,9 +173,9 @@
 					<button type="button" onclick={() => pick('swapr')} class="group col-span-2 flex flex-col items-center gap-1 text-center">
 						<img src="/objects/player.jpg" alt="Cornflower blue pocket music player" class="w-36 rounded-xl object-contain transition-transform duration-150 group-hover:-translate-y-1.5" />
 					</button>
-					<a href={person.instagram} {...linkAttrs(person.instagram)} class="group flex flex-col items-center gap-1 text-center">
+					<a href={person.linkedin} {...linkAttrs(person.linkedin)} class="group flex flex-col items-center gap-1 text-center">
 						<img src="/objects/hourglass.jpg" alt="Minimalist glass hourglass" class="w-full rounded-xl object-contain transition-transform duration-150 group-hover:-translate-y-1" />
-						<span class="font-mono text-[11px] leading-4 tracking-[0.4px] underline">Instagram ↗</span>
+						<span class="font-mono text-[11px] leading-4 tracking-[0.4px] underline">LinkedIn ↗</span>
 					</a>
 					<a href={person.spotify} target="_blank" rel="noreferrer" class="group flex flex-col items-center gap-1 text-center">
 						<img src="/objects/headphones.jpg" alt="Retro cream and navy headphones" class="w-full rounded-xl object-contain transition-transform duration-150 group-hover:-translate-y-1" />

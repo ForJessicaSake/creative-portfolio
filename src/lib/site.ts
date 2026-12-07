@@ -81,7 +81,6 @@ export const personGraph = {
 			url: `${siteUrl}/`,
 			image: `${siteUrl}/portrait.jpg`,
 			email: person.email,
-			telephone: '+234-810-529-1726',
 			address: {
 				'@type': 'PostalAddress',
 				addressLocality: 'Lagos',

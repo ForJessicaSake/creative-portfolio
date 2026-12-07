@@ -30,7 +30,6 @@
 				Based in Lagos, Nigeria (WAT / UTC+1). Available for frontend, fullstack product engineering,
 				and technical writing.
 			</p>
-			<p class="mt-3 font-mono text-[14px] text-muted">{person.phone}</p>
 		</article>
 
 		<article class="card-lift rounded-2xl border border-ink bg-card p-5 sm:p-6">
