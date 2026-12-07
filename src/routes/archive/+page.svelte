@@ -48,6 +48,18 @@
 				<Icon name="search" hidden />
 			</label>
 
+			<nav aria-label="Archive Pages" class="flex flex-col gap-1">
+				<CountRule title="Archive Pages" count={pages.length} />
+				{#each pages as item (item.href)}
+					<a
+						href={item.href}
+						class="nav-link font-mono text-[11px] leading-4 tracking-[0.4px]"
+					>
+						{item.label}
+					</a>
+				{/each}
+			</nav>
+
 			<div class="flex flex-col gap-1">
 				<CountRule title="Company Collaborations" count={companies.length} />
 				{#each visibleCompanies as item (item.id)}
@@ -77,18 +89,6 @@
 					</a>
 				{/each}
 			</div>
-
-			<nav aria-label="Archive Pages" class="flex flex-col gap-1">
-				<CountRule title="Archive Pages" count={pages.length} />
-				{#each pages as item (item.href)}
-					<a
-						href={item.href}
-						class="nav-link font-mono text-[11px] leading-4 tracking-[0.4px]"
-					>
-						{item.label}
-					</a>
-				{/each}
-			</nav>
 
 			<div class="mt-auto border-t border-line pt-4">
 				<a href="/journal" class="link-move font-mono text-[11px] leading-4 tracking-[0.4px] hover:underline">Switch to Journal View →</a>

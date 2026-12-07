@@ -71,7 +71,7 @@ export const pages = [
 export const companies = [
 	{
 		dates: 'Present',
-		name: 'Nefer / 9ja Settlement',
+		name: 'Nefer',
 		role: 'Frontend · Cross-border FX',
 		summary:
 			'Cross-border payments, foreign exchange conversions, and stablecoin settlement.',

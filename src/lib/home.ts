@@ -33,7 +33,7 @@ export const entries: Record<string, Entry> = {
 		linkText: 'See all company collaborations →'
 	},
 	nefer: {
-		tag: 'COMPANY WORK · NEFER / 9JA SETTLEMENT',
+		tag: 'COMPANY WORK · NEFER',
 		meta: 'Present · Frontend Engineer',
 		stack: 'Next.js · React Query · React Hook Form · Zod',
 		image: '/objects/workstation.jpg',
@@ -155,7 +155,7 @@ export const entries: Record<string, Entry> = {
 };
 
 export const directoryCompanies = [
-	{ id: 'nefer', icon: 'currency_exchange', name: 'Nefer / 9ja Settlement', dates: 'Present', body: entries.nefer.body },
+	{ id: 'nefer', icon: 'currency_exchange', name: 'Nefer', dates: 'Present', body: entries.nefer.body },
 	{ id: 'eventflutter', icon: 'event', name: 'EventFlutter', dates: 'Feb 2026 — Present', body: entries.eventflutter.body },
 	{ id: 'mizan', icon: 'account_balance', name: 'Peerless', dates: 'Apr 2026 — Nov 2026', body: entries.mizan.body },
 	{ id: 'kiakia', icon: 'payments', name: 'KiaKia Finance', dates: 'Nov 2023 — Apr 2026', body: entries.kiakia.body },
