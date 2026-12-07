@@ -292,7 +292,7 @@
 						</div>
 						<div class="flex items-center justify-between gap-2 border-t border-line-soft pt-2">
 							<a href="/swapr" class="link-move font-mono text-[11px] underline hover:text-secondary">Read case study →</a>
-							<span class="font-mono text-[11px] text-muted">Next.js · TanStack Query</span>
+							<span class="font-mono text-[11px] text-muted">Next.js · Tailwind · TanStack Query</span>
 						</div>
 					</article>
 					<article class="card-lift col-span-6 flex flex-col justify-between gap-4 rounded-xl border border-ink bg-card p-4">

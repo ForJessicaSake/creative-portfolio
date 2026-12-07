@@ -25,11 +25,11 @@
 			<dl class="mt-4 space-y-4 border-t border-ink/20 pt-4 text-[15px] leading-[22px]">
 				<div>
 					<dt class="text-muted">Role</dt>
-					<dd class="font-mono text-[16px]">Solo engineer & designer</dd>
+					<dd class="font-mono text-[16px]">Software engineer</dd>
 				</div>
 				<div>
 					<dt class="text-muted">Stack</dt>
-					<dd class="font-mono text-[16px]">Next.js · TypeScript · TanStack Query</dd>
+					<dd class="font-mono text-[16px]">Next.js · TypeScript · Tailwind · TanStack Query</dd>
 				</div>
 			</dl>
 			<a

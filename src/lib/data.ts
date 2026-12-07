@@ -131,7 +131,7 @@ export const projects = [
 		kind: 'Case study',
 		summary:
 			'A mock FX wallet for naira, dollars, pounds, euros, and yen, scoped as a four-hour build. A quote lasts thirty seconds. A failed poll keeps the last good rate. Confirming twice does not swap twice.',
-		tags: ['Next.js', 'TypeScript', 'TanStack Query'],
+		tags: ['Next.js', 'TypeScript', 'Tailwind', 'TanStack Query'],
 		image: '/objects/swapr.jpg',
 		href: '/swapr',
 		external: 'https://swapr-chi.vercel.app/'

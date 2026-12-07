@@ -75,7 +75,7 @@ export const entries: Record<string, Entry> = {
 	swapr: {
 		tag: 'INDEPENDENT PROJECT · CASE STUDY',
 		meta: 'Designed & Built Solo',
-		stack: 'Next.js · TypeScript · TanStack Query',
+		stack: 'Next.js · TypeScript · Tailwind · TanStack Query',
 		image: '/objects/swapr.jpg',
 		title: 'Swapr — Multi-Currency FX Wallet',
 		body: projects[0].summary,
