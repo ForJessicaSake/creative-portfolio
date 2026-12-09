@@ -69,7 +69,7 @@ export const pages = [
 
 export const companies = [
 	{
-		dates: 'Present',
+		dates: 'Nov 2026 — Present',
 		name: 'Nefer',
 		role: 'Frontend · Cross-border FX',
 		summary:
@@ -133,7 +133,9 @@ export const projects = [
 		tags: ['Next.js', 'TypeScript', 'Tailwind', 'TanStack Query'],
 		image: '/objects/swapr.jpg',
 		href: '/swapr',
-		external: 'https://swapr-chi.vercel.app/'
+		caseStudy: '/swapr',
+		external: 'https://swapr-chi.vercel.app/',
+		liveLabel: 'Live demo'
 	},
 	{
 		name: 'Oriel — Ikoyi Gallery',
@@ -142,8 +144,10 @@ export const projects = [
 			'A website for a gallery in Ikoyi. The current exhibition is the front door, and a shortlist stays in the browser so a visitor can take it into the room.',
 		tags: ['React', 'Tailwind'],
 		image: '/objects/oriel.jpg',
-		href: 'https://oriel-1j.vercel.app/',
-		external: 'https://oriel-1j.vercel.app/'
+		href: '/oriel',
+		caseStudy: '/oriel',
+		external: 'https://oriel-1j.vercel.app/',
+		liveLabel: 'Live demo'
 	},
 	{
 		name: 'Shop.co',
@@ -152,8 +156,10 @@ export const projects = [
 			'A clothing store with a public shop and an inventory admin. Checkout is Paystack. Storefront, admin, and API live in one monorepo.',
 		tags: ['Next.js', 'Node.js', 'MongoDB'],
 		image: '/objects/shop.jpg',
-		href: 'https://github.com/ForJessicaSake/Shop.co-ecommerce-store',
-		external: 'https://github.com/ForJessicaSake/Shop.co-ecommerce-store'
+		href: '/shop',
+		caseStudy: '/shop',
+		external: 'https://github.com/ForJessicaSake/Shop.co-ecommerce-store',
+		liveLabel: 'GitHub'
 	},
 	{
 		name: 'Goal Tracker',
@@ -163,7 +169,9 @@ export const projects = [
 		tags: ['React', 'Firebase'],
 		image: '/objects/goal.jpg',
 		href: 'https://goal-tracker-seven-beta.vercel.app/',
-		external: 'https://goal-tracker-seven-beta.vercel.app/'
+		caseStudy: '',
+		external: 'https://goal-tracker-seven-beta.vercel.app/',
+		liveLabel: 'Live demo'
 	}
 ];
 

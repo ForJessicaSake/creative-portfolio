@@ -62,7 +62,7 @@
 	<section class="mt-4 rounded-2xl border border-ink bg-card p-5 sm:p-6">
 		<div class="flex items-baseline justify-between gap-4">
 			<h2 class="font-mono text-[28px] leading-[34px] font-medium tracking-[-0.5px]">Skills & Stack</h2>
-			<p class="font-mono text-[11px] tracking-[0.12em] text-muted uppercase">9 categories</p>
+			<p class="font-mono text-[11px] tracking-[0.12em] text-muted uppercase">{skillGroups.length} categories</p>
 		</div>
 		<div class="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
 			{#each skillGroups as group (group.title)}

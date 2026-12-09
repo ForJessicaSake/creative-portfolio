@@ -41,7 +41,8 @@ export const routes = [
 	{
 		path: '/writing',
 		title: 'Writing — Jessica Ekpo',
-		description: 'Technical writing by Jessica Ekpo, including essays for Smashing Magazine and OpenReplay.'
+		description:
+			'Technical writing by Jessica Ekpo for Smashing Magazine, OpenReplay, Frontend Mentor, and Turing.'
 	},
 	{
 		path: '/about',
@@ -59,6 +60,16 @@ export const routes = [
 		path: '/swapr',
 		title: 'Swapr — Jessica Ekpo',
 		description: 'Swapr, a multi-currency FX wallet case study by Jessica Ekpo.'
+	},
+	{
+		path: '/oriel',
+		title: 'Oriel — Jessica Ekpo',
+		description: 'Oriel, an Ikoyi gallery site case study by Jessica Ekpo.'
+	},
+	{
+		path: '/shop',
+		title: 'Shop.co — Jessica Ekpo',
+		description: 'Shop.co, a storefront, admin, and Paystack checkout case study by Jessica Ekpo.'
 	}
 ] as const;
 

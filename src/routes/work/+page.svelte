@@ -74,6 +74,14 @@
 						</span>
 					</div>
 					<p class="mt-2 text-[15px] leading-[22px] text-muted">{project.summary}</p>
+					{#if project.caseStudy}
+						<div class="mt-3 flex flex-wrap items-center justify-between gap-2">
+							<a href={project.caseStudy} class="link-move font-mono text-[12px] underline">Read case study →</a>
+							<a href={project.external} {...linkAttrs(project.external)} class="font-mono text-[12px] text-muted hover:underline">
+								{project.liveLabel} ↗
+							</a>
+						</div>
+					{/if}
 					<p class="mt-3 font-mono text-[12px] text-muted">{project.tags.join(' · ')}</p>
 				</article>
 			{/each}

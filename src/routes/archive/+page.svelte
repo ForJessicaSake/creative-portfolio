@@ -4,13 +4,12 @@
 	import { pageMeta } from '#lib/site.ts';
 	import CountRule from '#lib/CountRule.svelte';
 	import Icon from '#lib/Icon.svelte';
-	import { channels, pages, person } from '#lib/data.ts';
+	import { channels, pages, person, skillGroups, writings } from '#lib/data.ts';
 	import {
 		deskGrid,
 		directoryCompanies as companies,
 		entries,
 		fallback,
-		homeSkills,
 		independents,
 		mobileDesk,
 		notes
@@ -277,7 +276,7 @@
 							<p class="text-[14px] leading-[21px] text-muted">{entries.oriel.body}</p>
 						</div>
 						<div class="flex flex-wrap items-center justify-between gap-2 border-t border-line-soft pt-2">
-							<button type="button" onclick={() => pick('oriel')} class="font-mono text-[11px] underline hover:text-secondary">Inspect notes</button>
+							<a href="/oriel" class="link-move font-mono text-[11px] underline hover:text-secondary">Read case study →</a>
 							<span class="font-mono text-[11px] text-muted">React · Tailwind CSS</span>
 						</div>
 					</article>
@@ -285,7 +284,7 @@
 						<img src="/objects/shop.jpg" alt="Shop.co Storefront preview" class="aspect-[16/10] w-full rounded-lg border border-line-soft object-cover" />
 						<h3 class="pt-1 text-[16px] leading-6 font-bold">Shop.co Storefront</h3>
 						<p class="text-[14px] leading-[21px] text-muted">{entries.shopco.body}</p>
-						<a href={entries.shopco.href} {...linkAttrs(entries.shopco.href)} class="font-mono text-[11px] text-secondary hover:underline">Next.js · Node.js · MongoDB</a>
+						<a href="/shop" class="font-mono text-[11px] underline hover:text-secondary">Read case study →</a>
 					</article>
 					<article class="card-lift flex flex-col justify-between gap-2 rounded-xl border border-line bg-low p-4">
 						<img src="/objects/goal.jpg" alt="Goal Tracker dashboard preview" class="aspect-[16/10] w-full rounded-lg border border-line-soft object-cover" />
@@ -296,40 +295,49 @@
 				</div>
 			</section>
 
-			<section class="flex flex-col gap-4 rounded-xl border border-ink bg-card p-4 sm:p-6">
+			<section class="flex flex-col gap-4">
 				<div class="flex flex-wrap items-center justify-between gap-2 border-b border-ink pb-1">
 					<div class="flex items-center gap-2">
 						<span class="font-mono text-[13px] font-medium text-secondary">03</span>
+						<h2 class="font-mono text-[22px] leading-7 font-medium tracking-[-0.25px] lg:text-[28px] lg:leading-[34px]">Technical Writing</h2>
+					</div>
+					<a href="/writing" class="font-mono text-[11px] underline">All articles →</a>
+				</div>
+				<div class="grid gap-4 md:grid-cols-2">
+					{#each writings as piece (piece.no)}
+						<a
+							href={piece.href}
+							{...linkAttrs(piece.href)}
+							class="card-lift flex flex-col gap-2 rounded-xl border border-ink bg-card p-4"
+						>
+							<span class="self-start rounded-full bg-chip px-2 py-0.5 font-mono text-[11px]">{piece.meta}</span>
+							<span class="text-[16px] leading-6 font-bold">{piece.title}</span>
+							<span class="text-[14px] leading-[21px] text-muted">{piece.summary}</span>
+						</a>
+					{/each}
+				</div>
+			</section>
+
+			<section class="flex flex-col gap-4 rounded-xl border border-ink bg-card p-4 sm:p-6">
+				<div class="flex flex-wrap items-center justify-between gap-2 border-b border-ink pb-1">
+					<div class="flex items-center gap-2">
+						<span class="font-mono text-[13px] font-medium text-secondary">04</span>
 						<h2 class="font-mono text-[22px] leading-7 font-medium tracking-[-0.25px] lg:text-[28px] lg:leading-[34px]">Skills & Stack</h2>
 					</div>
-					<span class="font-mono text-[11px] text-muted">9 core disciplines</span>
+					<span class="font-mono text-[11px] text-muted">{skillGroups.length} core disciplines</span>
 				</div>
 				<div class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
-					{#each homeSkills as [title, items] (title)}
+					{#each skillGroups as group (group.title)}
 						<div class="skill-cell flex flex-col gap-1">
-							<span class="text-[14px] leading-5 font-bold">{title}</span>
-							<span class="font-mono text-[11px] leading-4 tracking-[0.4px] text-muted">{items}</span>
+							<span class="text-[14px] leading-5 font-bold">{group.title}</span>
+							<span class="font-mono text-[11px] leading-4 tracking-[0.4px] text-muted">{group.items}</span>
 						</div>
 					{/each}
 				</div>
 			</section>
 
-			<section class="grid items-stretch gap-6 lg:grid-cols-12">
-				<div class="card-lift flex flex-col justify-between gap-2 rounded-xl border border-line bg-card p-4 sm:p-6 lg:col-span-7">
-					<div class="flex items-center justify-between gap-2 border-b border-line-soft pb-1">
-						<span class="font-mono text-[13px] font-medium">04 · Technical Writing</span>
-						<a href="/writing" class="shrink-0 font-mono text-[11px] underline">All articles →</a>
-					</div>
-					<div class="flex flex-col gap-1">
-						<a href="https://www.smashingmagazine.com/2023/05/safest-way-hide-api-keys-react/" target="_blank" rel="noreferrer" class="link-move text-[14px] leading-[21px] hover:underline">
-							Smashing Magazine — The Safest Way To Hide Your API Keys When Using React
-						</a>
-						<a href="https://blog.openreplay.com/you-dont-need-a-state-management-library--use-ustate-plus-context/" target="_blank" rel="noreferrer" class="link-move text-[14px] leading-[21px] hover:underline">
-							OpenReplay — You Don't Need a State Management Library
-						</a>
-					</div>
-				</div>
-				<div class="card-lift flex flex-col justify-between gap-2 rounded-xl border border-line bg-warm p-4 sm:p-6 lg:col-span-5">
+			<section class="grid items-stretch gap-6">
+				<div class="card-lift flex flex-col justify-between gap-2 rounded-xl border border-line bg-warm p-4 sm:p-6">
 					<div class="flex items-center justify-between gap-2 border-b border-line-soft pb-1">
 						<span class="font-mono text-[13px] font-medium">Off-Keyboard · Chess & Music</span>
 						<a href={person.spotify} target="_blank" rel="noreferrer" class="shrink-0 font-mono text-[11px] underline">Spotify ↗</a>

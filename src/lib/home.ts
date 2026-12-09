@@ -34,7 +34,7 @@ export const entries: Record<string, Entry> = {
 	},
 	nefer: {
 		tag: 'COMPANY WORK · NEFER',
-		meta: 'Present · Frontend Engineer',
+		meta: 'Nov 2026 — Present · Frontend Engineer',
 		stack: 'Next.js · React Query · React Hook Form · Zod',
 		image: '/objects/workstation.jpg',
 		title: 'Cross-Border FX & Stablecoin',
@@ -89,8 +89,8 @@ export const entries: Record<string, Entry> = {
 		image: '/objects/oriel.jpg',
 		title: 'Oriel — Ikoyi Gallery',
 		body: projects[1].summary,
-		href: 'https://oriel-1j.vercel.app/',
-		linkText: 'Open Oriel →'
+		href: '/oriel',
+		linkText: 'Read Oriel case study →'
 	},
 	shopco: {
 		tag: 'INDEPENDENT PROJECT',
@@ -99,8 +99,8 @@ export const entries: Record<string, Entry> = {
 		image: '/objects/shop.jpg',
 		title: 'Shop.co — Storefront',
 		body: projects[2].summary,
-		href: 'https://github.com/ForJessicaSake/Shop.co-ecommerce-store',
-		linkText: 'Open Shop.co →'
+		href: '/shop',
+		linkText: 'Read Shop.co case study →'
 	},
 	goals: {
 		tag: 'INDEPENDENT PROJECT',
@@ -155,7 +155,7 @@ export const entries: Record<string, Entry> = {
 };
 
 export const directoryCompanies = [
-	{ id: 'nefer', icon: 'currency_exchange', name: 'Nefer', dates: 'Present', body: entries.nefer.body },
+	{ id: 'nefer', icon: 'currency_exchange', name: 'Nefer', dates: 'Nov 2026 — Present', body: entries.nefer.body },
 	{ id: 'eventflutter', icon: 'event', name: 'EventFlutter', dates: 'Feb 2026 — Present', body: entries.eventflutter.body },
 	{ id: 'mizan', icon: 'account_balance', name: 'Peerless', dates: 'Apr 2026 — Nov 2026', body: entries.mizan.body },
 	{ id: 'kiakia', icon: 'payments', name: 'KiaKia Finance', dates: 'Nov 2023 — Apr 2026', body: entries.kiakia.body },
@@ -173,6 +173,8 @@ export const independents = [
 export const notes = [
 	{ icon: 'article', name: 'Smashing Magazine', href: 'https://www.smashingmagazine.com/2023/05/safest-way-hide-api-keys-react/' },
 	{ icon: 'article', name: 'OpenReplay', href: 'https://blog.openreplay.com/you-dont-need-a-state-management-library--use-ustate-plus-context/' },
+	{ icon: 'article', name: 'Frontend Mentor', href: 'https://www.frontendmentor.io/articles/managing-complex-forms-in-react-using-formik-and-yup-C2DlPAsgp6' },
+	{ icon: 'article', name: 'Turing', href: 'https://www.turing.com/kb/how-to-create-slider-in-js' },
 	{ icon: 'rss_feed', name: 'Hashnode', href: person.hashnode }
 ];
 
@@ -204,15 +206,3 @@ export const deskGrid = [
 	{ id: 'smashing', src: '/objects/notebook.jpg', label: 'Desk Notes', fit: 'object-contain' },
 	{ id: 'kiakia', src: '/objects/lamp.jpg', label: 'Late Builds', fit: 'object-contain' }
 ];
-
-export const homeSkills = [
-	['Frontend', 'JavaScript (ES6+), TypeScript, React.js, React Native, Next.js, Svelte, HTML5, CSS3, Tailwind CSS'],
-	['State Management', 'Context API, Zustand, Jotai, Redux Toolkit (RTK), TanStack Query'],
-	['Backend & Services', 'Node.js, NestJS, Fastify, Express.js, Python, MongoDB, Mongoose, PostgreSQL, Redis, RabbitMQ, Firebase, Supabase, Sanity CMS'],
-	['Testing & CI/CD', 'Playwright, Integration Testing, GitHub Actions'],
-	['Forms & Validation', 'React Hook Form, Formik, Yup, Zod'],
-	['Payments', 'Stripe, Paystack, Fincra, Escrow Systems'],
-	['Messaging & Notifications', 'Twilio, WhatsApp API, OTP Auth'],
-	['Tools & Workflow', 'Git, GitHub, GitLab, Bitbucket, Figma, Jira, Notion, Trello, GoHighLevel'],
-	['AI-Assisted Development', 'Cursor, GitHub Copilot, Claude']
-] as const;
